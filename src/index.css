@@ -1,0 +1,82 @@
+body {
+  background-color: #0f172a;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+.box {
+  position: relative;
+  width: 200px;
+  height: 250px;
+  margin: 20px auto;
+  margin-top: 40px;
+
+  border-radius: 0 0 100px 100px / 0 0 35px 35px;
+
+  border-left: 2px solid rgba(106, 112, 222, 0.8);
+  border-right: 2px solid rgba(106, 112, 222, 0.8);
+  border-bottom: 2px solid rgba(106, 112, 222, 0.8);
+
+  background: linear-gradient(
+    90deg,
+    rgba(106, 112, 222, 0.35) 0%,
+    rgba(106, 112, 222, 0.1) 25%,
+    rgba(106, 112, 222, 0.05) 50%,
+    rgba(106, 112, 222, 0.1) 75%,
+    rgba(106, 112, 222, 0.35) 100%
+  );
+
+  box-shadow: 0 10px 25px rgba(7, 4, 150, 0.429);
+}
+
+.box::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 0;
+  width: 100%;
+  height: 25px;
+  border: 2px solid rgba(106, 112, 222, 0.8);
+  border-radius: 50%;
+  box-sizing: border-box;
+  background: rgba(106, 112, 222, 0.15);
+  z-index: 5;
+}
+
+.water {
+  position: absolute;
+  bottom: 0px;
+  /* left: 0; */
+  width: 100%;
+  /* height: 70%; */
+  background: linear-gradient(180deg, #00b4db 0%, #0083b0 100%);
+  border-radius: 0 0 100px 100px / 0 0 35px 35px;
+  transition: height 0.5s ease-in-out;
+}
+
+.water::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 0;
+  width: 100%;
+  height: 28px;
+  border: 2px solid rgba(106, 112, 222, 0.8);
+  border-radius: 50%;
+  box-sizing: border-box;
+  background: rgba(87, 94, 217, 1);
+  /* animation: wave-pulse 2.5s infinite linear; */
+  animation: wave-pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes wave-pulse {
+  0% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-7px) scaleY(1.3);
+  }
+  100% {
+    transform: translateY(0px) scaleY(1);
+  }
+}
