@@ -22,7 +22,7 @@ This dashboard communicates directly with the ESP32 over the local network (LAN)
   <img src="./app-full-level.jpg" width="30%" alt="Full Water Level" />
 </p>
 
-## Live Demo (Optional)
+## Live Demo
 
 You can view the dashboard UI here: [gawdat-kodare-water-level.netlify.app](https://gawdat-kodare-water-level.netlify.app)
 
